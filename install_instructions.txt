@@ -1,0 +1,33 @@
+PAISABAZAAR CREDIT SCORE ANALYSIS - SETUP INSTRUCTIONS
+======================================================
+
+ISSUE: Windows Store Python has package installation restrictions.
+
+SOLUTIONS:
+
+Option 1 - Install Regular Python (RECOMMENDED):
+1. Go to https://python.org/downloads
+2. Download Python 3.11 or 3.12 (not from Windows Store)
+3. Install with "Add to PATH" checked
+4. Run: pip install pandas numpy matplotlib seaborn scikit-learn joblib
+
+Option 2 - Use Anaconda (EASIEST):
+1. Download Anaconda from https://anaconda.com
+2. Install Anaconda (includes all packages)
+3. Open Anaconda Navigator -> Jupyter Notebook
+4. Navigate to project folder and open Complete_Paisabazaar_Analysis.ipynb
+
+Option 3 - Use Google Colab (ONLINE):
+1. Go to https://colab.research.google.com
+2. Upload Complete_Paisabazaar_Analysis.ipynb
+3. Upload dataset-2.csv
+4. Run all cells (packages pre-installed)
+
+CURRENT STATUS:
+✅ Dataset loaded successfully (100,000 rows × 28 columns)
+✅ Target variable found (Good, Standard, Poor)
+✅ Data is clean (no missing values)
+❌ Visualization packages need installation
+
+RECOMMENDATION:
+Use Anaconda for easiest setup, or install regular Python from python.org
